@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+.env
+.replit
+.apt_pkgs.list
+*.log
+auth_export.json
+db.sqlite
+migrations
